@@ -13,4 +13,3 @@ jobs:
     uses: hemilabs/.github/.github/workflows/npm-publish.yml@c1b3c0381dea671b3bc91bdbe08013851c6a6c67
     with:
       package-manager: pnpm
-    secrets: inherit
