@@ -12,14 +12,6 @@ minimumReleaseAgeExclude:
 
 onlyBuiltDependencies: []
 
-overrides:
-  # viem >=2.52 pins ox to exactly 0.14.29, whose experimental `tempo` module
-  # has a type error (TS2322 in tempo/KeyAuthorization.ts). Our build:cjs step
-  # emits CommonJS, which forces classic node resolution that type-checks ox's
-  # raw .ts source and trips the error. Hold viem at 2.51.3 (ox 0.14.25) until
-  # a fixed ox is released. Remove this override then.
-  viem: 2.51.3
-
 packages:
   - "."
 
