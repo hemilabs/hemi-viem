@@ -42,7 +42,7 @@
   },
   "devDependencies": {
     "@commitlint/cli": "^21.1.0",
-    "@vitest/coverage-v8": "^4.1.9",
+    "@vitest/coverage-v8": "^5.1.2",
     "better-sort-github-actions": "1.0.0",
     "better-sort-package-json": "^1.1.0",
     "commitlint-config-bloq": "^1.0.0",
@@ -54,7 +54,7 @@
     "prettier": "^3.4.2",
     "typescript": "^5.7.2",
     "viem": "^2.58.6",
-    "vitest": "^4.1.9"
+    "vitest": "^5.1.2"
   },
   "peerDependencies": {
     "viem": "^2.x"
